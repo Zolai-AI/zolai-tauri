@@ -1,5 +1,6 @@
 # Progress Tracker
 
+**Last reviewed:** 2026-11-25 (workspace plan refresh; verify statuses against current repo evidence before execution)
 ## 2026-09-04 — Setup baseline
 - Repo connected to `Zolai-AI/zolai-tauri`.
 - Tauri 2 desktop shell wrapping Next.js app; bundled core server + GGUF.
@@ -287,7 +288,7 @@
 
 ### Deprecated Table References Fixed
 - `ingest_all_to_db.py`: `UPDATE vocab` → `UPDATE zolai_vocabulary`
-- `ingest_all_data.py`: 
+- `ingest_all_data.py`:
   - 3x `INSERT INTO bible_context` → `INSERT INTO zolai_bible_analysis`
   - 2x `UPDATE vocab` → `UPDATE zolai_vocabulary`
 - Verified: 0 deprecated table writes remain in scripts
